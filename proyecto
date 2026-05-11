@@ -1,0 +1,3 @@
+git remote add origin https://github.com/nruiz4651-dot/mi-primer-repositorio.git
+git branch -M main
+git push -u origin main
